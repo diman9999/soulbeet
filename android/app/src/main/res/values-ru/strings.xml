@@ -17,7 +17,7 @@
     <string name="android_common_delete">Удалить</string>
     <string name="android_common_deleting">Удаление...</string>
     <string name="android_common_description_optional">Описание (необязательно)</string>
-    <string name="android_common_discard">Удалить</string>
+    <string name="android_common_discard">Убрать</string>
     <string name="android_common_done">Готово</string>
     <string name="android_common_download">Скачать</string>
     <string name="android_common_downloaded">Загружено</string>
@@ -26,7 +26,7 @@
     <string name="android_common_in_library">В медиатеке</string>
     <string name="android_common_in_library_upper">В МЕДИАТЕКЕ</string>
     <string name="android_common_in_your_library">В вашей медиатеке</string>
-    <string name="android_common_incomplete">Не полностью</string>
+    <string name="android_common_incomplete">Неполная</string>
     <string name="android_common_loading">Загрузка...</string>
     <string name="android_common_loading_tracks">Загрузка треков...</string>
     <string name="android_common_more_options_item_cd">Другие действия: %1$s</string>
@@ -407,7 +407,7 @@
     <string name="android_mood_pick_to_preview">Выберите настроение для превью</string>
     <string name="android_mood_preview_upper">ПРЕВЬЮ</string>
     <string name="android_mood_quick_moods">Быстрые настроения</string>
-    <string name="android_mood_relax_filters">Ослабить фильтры</string>
+    <string name="android_mood_relax_filters">Смягчить фильтры</string>
     <string name="android_mood_rotation">Ротация</string>
     <string name="android_mood_rotation_all">Вся медиатека</string>
     <string name="android_mood_rotation_favorites">Избранное</string>
@@ -740,7 +740,7 @@
     <string name="android_settings_endless_sub">Автоматически добавляет похожие треки в конец очереди</string>
     <string name="android_settings_endless_threshold">Порог пополнения</string>
     <string name="android_settings_endless_title">Автоподбор</string>
-    <string name="android_settings_folder_hint_lost">Soulbeet не может сохранять музыку сюда. Выберите папку снова для восстановления доступа.</string>
+    <string name="android_settings_folder_hint_lost">Soulbeet не может сохранять музыку сюда. Выберите папку снова, чтобы восстановить доступ, или укажите другую.</string>
     <string name="android_settings_folder_hint_private">Выберите общую папку, чтобы слушать загрузки в других плеерах и сохранить их при удалении Soulbeet.</string>
     <string name="android_settings_folder_hint_shared">Новые загрузки доступны другим приложениям и сохранятся при удалении Soulbeet. Очистка кэша может удалять незакреплённые треки.</string>
     <string name="android_settings_loading_cache">Загрузка данных кэша...</string>
@@ -778,7 +778,7 @@
     <string name="android_settings_replaygain_title">Выравнивание громкости (ReplayGain)</string>
     <string name="android_settings_retry_failed">Повторить неудачные (%1$d)</string>
     <string name="android_settings_rg_album">Альбом</string>
-    <string name="android_settings_rg_album_desc">Сохранять динамику альбома по уровню альбома.</string>
+    <string name="android_settings_rg_album_desc">Сохранять динамику альбома, используя его уровень громкости, когда он доступен.</string>
     <string name="android_settings_rg_auto">Авто</string>
     <string name="android_settings_rg_auto_desc">Уровень альбома для целых альбомов, уровень трека для плейлистов, миксов и перемешивания.</string>
     <string name="android_settings_rg_off">Выкл</string>
