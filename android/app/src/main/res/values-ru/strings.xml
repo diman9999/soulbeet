@@ -17,7 +17,7 @@
     <string name="android_common_delete">Удалить</string>
     <string name="android_common_deleting">Удаление...</string>
     <string name="android_common_description_optional">Описание (необязательно)</string>
-    <string name="android_common_discard">Удалить</string>
+    <string name="android_common_discard">Убрать</string>
     <string name="android_common_done">Готово</string>
     <string name="android_common_download">Скачать</string>
     <string name="android_common_downloaded">Загружено</string>
@@ -26,7 +26,7 @@
     <string name="android_common_in_library">В медиатеке</string>
     <string name="android_common_in_library_upper">В МЕДИАТЕКЕ</string>
     <string name="android_common_in_your_library">В вашей медиатеке</string>
-    <string name="android_common_incomplete">Не полностью</string>
+    <string name="android_common_incomplete">Неполная</string>
     <string name="android_common_loading">Загрузка...</string>
     <string name="android_common_loading_tracks">Загрузка треков...</string>
     <string name="android_common_more_options_item_cd">Другие действия: %1$s</string>
@@ -140,7 +140,7 @@
     <string name="android_discover_mode_for_you">Для вас</string>
     <string name="android_discover_mode_living_mixes">Живые миксы</string>
     <string name="android_discover_mode_play_mood">Под настроение</string>
-    <string name="android_discover_mode_your_sound">Музыкальная ДНК</string>
+    <string name="android_discover_mode_your_sound">Музыкальный портрет</string>
     <string name="android_discover_music_origins">Ваша география музыки</string>
     <string name="android_discover_no_tracks_era">Для этой эпохи пока нет доступных треков.</string>
     <string name="android_discover_no_tracks_mix">В этом миксе пока нет доступных треков.</string>
@@ -195,7 +195,7 @@
     <string name="android_guard_album_delete_all_title">Удалить альбом навсегда?</string>
     <string name="android_guard_album_delete_partial_body">Подтверждение навсегда удалит %1$s из %2$s треков%3$s с диска и из Beets. Общие и недоступные треки останутся нетронутыми.</string>
     <string name="android_guard_album_delete_partial_title">Удалить треки альбома?</string>
-    <string name="android_guard_album_protect_body">Все треки этого альбома используются другими слушателями и останутся на диске. Подтверждение уберёт их из избранного и скроет (%1$s) из миксов.</string>
+    <string name="android_guard_album_protect_body">Все треки этого альбома используются другими слушателями и останутся на диске. Подтверждение уберёт из избранного и рекомендаций (%1$s) треков.</string>
     <string name="android_guard_album_shared_title">Общий альбом медиатеки</string>
     <string name="android_guard_album_unavailable_title">Удаление недоступно</string>
     <string name="android_guard_delete_track_btn">Удалить трек</string>
@@ -228,7 +228,7 @@
     <string name="android_home_sync_now_cta">Синхронизировать</string>
     <string name="android_home_syncing_library">Синхронизация медиатеки...</string>
     <string name="android_home_your_playlists">Ваши плейлисты</string>
-    <string name="android_home_your_sound_upper">ВАШ ЗВУК</string>
+    <string name="android_home_your_sound_upper">МУЗЫКАЛЬНЫЙ ПОРТРЕТ</string>
     <string name="android_library_album_actions_cd">Действия с альбомом</string>
     <string name="android_library_albums_count_upper">АЛЬБОМЫ (%1$d)</string>
     <string name="android_library_all_tracks_count_upper">ВСЕ ТРЕКИ (%1$d)</string>
@@ -407,7 +407,7 @@
     <string name="android_mood_pick_to_preview">Выберите настроение для превью</string>
     <string name="android_mood_preview_upper">ПРЕВЬЮ</string>
     <string name="android_mood_quick_moods">Быстрые настроения</string>
-    <string name="android_mood_relax_filters">Ослабить фильтры</string>
+    <string name="android_mood_relax_filters">Смягчить фильтры</string>
     <string name="android_mood_rotation">Ротация</string>
     <string name="android_mood_rotation_all">Вся медиатека</string>
     <string name="android_mood_rotation_favorites">Избранное</string>
@@ -458,7 +458,7 @@
     <string name="android_onboarding_hide_pw_cd">Скрыть пароль</string>
     <string name="android_onboarding_http_warning">Нешифрованный HTTP вне локальной сети. Для удалённого доступа используйте HTTPS.</string>
     <string name="android_onboarding_link_computer">Подключить с компьютера</string>
-    <string name="android_onboarding_link_instructions">Откройте Настройки &gt; Аккаунт и Приложения на компьютере и выберите «Привязать устройство».</string>
+    <string name="android_onboarding_link_instructions">Откройте Настройки &gt; Аккаунт и приложения на компьютере и выберите «Привязать устройство».</string>
     <string name="android_onboarding_password">Пароль</string>
     <string name="android_onboarding_scan_qr">Сканировать QR-код</string>
     <string name="android_onboarding_server_address">Адрес сервера</string>
@@ -740,7 +740,7 @@
     <string name="android_settings_endless_sub">Автоматически добавляет похожие треки в конец очереди</string>
     <string name="android_settings_endless_threshold">Порог пополнения</string>
     <string name="android_settings_endless_title">Автоподбор</string>
-    <string name="android_settings_folder_hint_lost">Soulbeet не может сохранять музыку сюда. Выберите папку снова для восстановления доступа.</string>
+    <string name="android_settings_folder_hint_lost">Soulbeet не может сохранять музыку сюда. Выберите папку снова, чтобы восстановить доступ, или укажите другую.</string>
     <string name="android_settings_folder_hint_private">Выберите общую папку, чтобы слушать загрузки в других плеерах и сохранить их при удалении Soulbeet.</string>
     <string name="android_settings_folder_hint_shared">Новые загрузки доступны другим приложениям и сохранятся при удалении Soulbeet. Очистка кэша может удалять незакреплённые треки.</string>
     <string name="android_settings_loading_cache">Загрузка данных кэша...</string>
@@ -778,7 +778,7 @@
     <string name="android_settings_replaygain_title">Выравнивание громкости (ReplayGain)</string>
     <string name="android_settings_retry_failed">Повторить неудачные (%1$d)</string>
     <string name="android_settings_rg_album">Альбом</string>
-    <string name="android_settings_rg_album_desc">Сохранять динамику альбома по уровню альбома.</string>
+    <string name="android_settings_rg_album_desc">Сохранять динамику альбома, используя его уровень громкости, когда он доступен.</string>
     <string name="android_settings_rg_auto">Авто</string>
     <string name="android_settings_rg_auto_desc">Уровень альбома для целых альбомов, уровень трека для плейлистов, миксов и перемешивания.</string>
     <string name="android_settings_rg_off">Выкл</string>
@@ -889,7 +889,7 @@
     <string name="android_sound_rising_sub">Быстрее всех растут в ваших прослушиваниях</string>
     <string name="android_sound_signature_sounds">Характерные стили</string>
     <string name="android_sound_signature_sub">Нажмите на стиль, чтобы собрать сессию</string>
-    <string name="android_sound_stat_explored">Изучено медиатеки</string>
+    <string name="android_sound_stat_explored">Прослушано</string>
     <string name="android_sound_stat_favorites">Избранное</string>
     <string name="android_sound_stat_plays">Всего прослушиваний</string>
     <string name="android_sound_stat_songs">Треков в медиатеке</string>
